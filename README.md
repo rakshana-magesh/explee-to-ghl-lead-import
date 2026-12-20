@@ -1,6 +1,6 @@
 # Explee Lead Import to GoHighLevel
 
-An n8n workflow that checks Explee for new prospect replies every 12 hours and creates or updates the matching contact in GoHighLevel, with phone numbers and company details pulled from the reply itself.
+An n8n workflow that checks Explee for new prospect replies every 12 hours and creates or updates the matching contact in GoHighLevel, with phone numbers and company details pulled from the reply itself. Explee is an AI-powered B2B sales and lead generation platform that acts as an AI sales development representative (SDR) to find prospects, send outreach, and book meetings.
 
 ![n8n canvas](docs/canvas.png)
 
